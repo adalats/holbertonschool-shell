@@ -1,2 +1,2 @@
 #!/bin/bash
-echo '"(Ôo)'
+printf "\x22(%b)\x27\n" "$(printf "\xd4o")"
