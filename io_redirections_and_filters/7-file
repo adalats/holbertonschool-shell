@@ -1,2 +1,2 @@
 #!/bin/bash
-echo "ZWNobyAiQmVzdCBTY2hvb2wiID4gJ1wnIkJlc3QgU2Nob29sIidcJ1wqXCQ/ISdcJyInCg==" | base64 -d | sh
+printf "Best School\n" > '\'"Best School"'\'\*$?!'\'"'
